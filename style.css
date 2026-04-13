@@ -1,0 +1,87 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body{
+    background: lightblue;
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap:2em;
+}
+
+.form1{
+    width: 350px;
+    padding: 20px 20px;
+    border-radius: 10px;
+    background-color: white;
+}
+h2{
+    margin-bottom: 10px;
+}
+
+.form1 input,.form1 select{
+    margin-top: 10px;
+    width: 100%;
+    padding: 6px 10px;
+    font-size: 17px;
+    border-radius: 6px;
+    border: 2px solid black;
+}
+
+.form1 button{
+    height: 25px;
+    width: 100%;
+    margin-top: 20px;
+    height: 40px;
+    cursor: pointer;
+    font-size: 18px;
+    font-weight: bold;
+    background-color: black;
+    color: white;
+}
+
+.form1 .input-field:focus-within input,
+.form1 .input-field:focus-within select{
+    border: 2px solid blue;
+}
+.form2{
+    width: 350px;
+    padding: 20px 20px;
+    border-radius: 10px;
+    background-color: white;
+}
+h2{
+    margin-bottom: 10px;
+}
+
+.form2 input,.form2 select{
+    margin-top: 10px;
+    width: 100%;
+    padding: 6px 10px;
+    font-size: 17px;
+    border-radius: 6px;
+    border: 2px solid black;
+}
+
+.form2 button{
+    height: 25px;
+    width: 100%;
+    margin-top: 20px;
+    height: 40px;
+    cursor: pointer;
+    font-size: 18px;
+    font-weight: bold;
+    background-color: black;
+    color: white;
+}
+
+.form2 .input-field:focus-within input,
+.form2 .input-field:focus-within select{
+    border: 2px solid blue;
+}
